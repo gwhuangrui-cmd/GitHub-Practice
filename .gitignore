@@ -1,0 +1,18 @@
+# Compiled output
+out/
+out-test/
+*.class
+
+# Local save file created by the game
+savegame.txt
+
+# Editor / OS noise
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# javac argument files
+files.txt
+sources.txt
